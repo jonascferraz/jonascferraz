@@ -3,11 +3,11 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=jonascferraz&label=Profile%20views&color=0e75b6&style=flat" alt="jonascferraz" /> </p>
 
-- 🔭 Atualmente trabalho na **Farsoft Systems**
+- 🔭 Founder e CEO **GRB Soluções em Tecnologia**
 
-- 🌱 Atualmente estou aprendendo **Mysql,Python**
+- 🌱 Atualmente estou aprendendo **Delphi,Mysql,Python**
 
-- 💬 Pergunte - me sobre **Mysql**
+- 💬 Pergunte - me sobre **Mysql/Redes/Active Directory/Windows Server**
 
 - 📄 Experiências: [https://www.linkedin.com/in/jonascferrazti](https://www.linkedin.com/in/jonascferrazti)
 
