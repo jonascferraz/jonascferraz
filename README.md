@@ -2,7 +2,7 @@
 
 # Jonas Carvalho Ferraz
 
-### Fundador da **LFB Soluções TI** · Desenvolvedor Full Stack · Automação & IA
+### Analista de Sistemas · Fundador da **LFB Soluções TI** · Automação & IA
 
 Sistemas sob medida, automação de processos e integrações para empresas do Sul de Minas e região.
 
@@ -16,11 +16,12 @@ Sistemas sob medida, automação de processos e integrações para empresas do S
 
 ## 🏢 Sobre mim
 
-Sou fundador da **LFB Soluções TI** (antiga GRB Soluções), empresa de tecnologia de Pouso Alegre – MG. Desenvolvo software próprio e sob medida, automatizo processos e integro sistemas de terceiros, como bancos, WhatsApp, ERPs e APIs. Também cuido de infraestrutura, redes e suporte para escolas e empresas da região.
+Trabalho com tecnologia **desde os 15 anos**, sempre com foco em **análise e desenvolvimento de sistemas**. Hoje sou fundador da **LFB Soluções TI** (antiga GRB Soluções), empresa de tecnologia de Pouso Alegre – MG. Desenvolvo software próprio e sob medida, automatizo processos e integro sistemas de terceiros, como bancos, WhatsApp, ERPs e APIs. Também cuido de infraestrutura, redes e suporte para escolas e empresas da região.
 
-- 🚀 **Hoje:** sistemas web em TypeScript, automações e agentes de IA
-- 🧾 **Fiscal:** emissão automática de NFS-e e integração com ERPs
-- 🏦 **Integrações:** API Sicoob (Pix/boletos), WhatsApp, APIs REST
+- 🧭 **Análise de sistemas:** levantamento de requisitos, modelagem de processos e banco de dados
+- 🚀 **Desenvolvimento:** sistemas web em TypeScript, automações e agentes de IA
+- 🧾 **Fiscal:** emissão automática de NFS-e, arquivos fiscais e integração com ERPs
+- 🏦 **Integrações:** Pix e boletos via API bancária, WhatsApp, APIs REST
 - 🖧 **Infra:** redes, Active Directory, Windows Server, Docker, servidores de arquivos
 - 🃏 Também à frente da **DeckHub BR**, loja e comunidade de card games (Magic / Pokémon)
 
@@ -30,16 +31,15 @@ Sou fundador da **LFB Soluções TI** (antiga GRB Soluções), empresa de tecnol
 
 | Projeto | O que é | Stack |
 |---|---|---|
-| **Beton Lab – Controle Tecnológico** | Sistema web de ensaios e laudos de materiais para laboratório de concreto | TypeScript |
-| **LFB HQ** | Escritório virtual de agentes de IA com memória central | TypeScript · IA |
-| **Automação WhatsApp** | Robô de conteúdo e publicação automática para afiliados | TypeScript |
-| **LFB NFS-e** | Emissão automática de NFS-e "em 3 cliques" | TypeScript |
-| **ERP LFB** | ERP e gestão fiscal com integrações | TypeScript · SQL |
+| **Controle Tecnológico de Materiais** | Sistema web para laboratório de engenharia: ensaios, rastreio de amostras e emissão de laudos | TypeScript |
+| **LFB HQ** | Escritório virtual de agentes de IA com memória central compartilhada | TypeScript · IA |
+| **Estúdio de Conteúdo Automatizado** | Robô que cria e publica conteúdo para afiliados no WhatsApp e redes sociais | TypeScript |
+| **LFB NFS-e** | Módulo de emissão automática de NFS-e "em 3 cliques" | TypeScript |
 | **AgendaNow** | SaaS de agendamento e gestão para barbearias | TypeScript |
-| **Sistema Britare** | Plataforma para cliente do setor de mineração | TypeScript |
-| **DeckHub BR** | E-commerce de TCG + carteira de cartas Pokémon | TypeScript |
+| **DeckHub BR** | E-commerce de card games + carteira digital de cartas Pokémon | TypeScript |
+| **Sites institucionais** | Sites de empresas parceiras e da própria LFB | TypeScript |
 
-> A maior parte dos repositórios é privada (projetos de clientes). Os números abaixo incluem essas contribuições.
+> Os projetos de clientes ficam em repositórios privados, por isso os nomes são omitidos. Os números abaixo incluem essas contribuições.
 
 ---
 
