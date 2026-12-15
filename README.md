@@ -15,7 +15,7 @@ Sistemas sob medida, automação de processos e integrações para empresas.
 
 ## 🏢 Sobre mim
 
-Trabalho com tecnologia **desde os 15 anos**, sempre com foco em **análise e desenvolvimento de sistemas**. Hoje sou fundador da **LFB Soluções TI** (antiga GRB Soluções), empresa de tecnologia. Desenvolvo software próprio e sob medida, automatizo processos e integro sistemas de terceiros, como bancos, WhatsApp, ERPs e APIs. Também cuido de infraestrutura, redes e suporte técnico.
+Trabalho com tecnologia **desde os 15 anos**, sempre com foco em **análise e desenvolvimento de sistemas**. Hoje sou fundador da **LFB Soluções TI**, empresa de tecnologia. Desenvolvo software próprio e sob medida, automatizo processos e integro sistemas de terceiros, como bancos, WhatsApp, ERPs e APIs. Também cuido de infraestrutura, redes e suporte técnico.
 
 - 🧭 **Análise de sistemas:** levantamento de requisitos, modelagem de processos e banco de dados
 - 🚀 **Desenvolvimento:** sistemas web em TypeScript, automações e agentes de IA
