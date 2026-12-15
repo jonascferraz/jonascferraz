@@ -37,13 +37,6 @@ Trabalho com tecnologia **desde os 15 anos**, sempre com foco em **análise e de
 | **Analista de Suporte N2 · ERP fiscal** | Implantação de ERP, relatórios em SQL, obrigações fiscais (EFD ICMS/IPI, PIS/COFINS, SINTEGRA), MySQL/Firebird, mais de 6.000 atendimentos por ano |
 | **Analista de Sistemas · ERP** | Implantação de ERP, levantamento de requisitos e resolução de problemas em clientes |
 
----|---|---|
-| 2020 – hoje | **Fundador · LFB Soluções TI** | Sistemas sob medida, automação, IA, integrações e infraestrutura para empresas |
-| 2025 – 2026 | **Suporte Técnico · VMS/VCA** | Suporte remoto a plataforma de videomonitoramento inteligente de empresa multinacional |
-| 2025 – 2026 | **Tecnólogo em Redes · setor público de saúde** | LAN/WAN/VPN, AD/GPO, Hyper-V/VMware, firewall, IDS/IPS, telefonia IP e adequação à LGPD |
-| 2019 – 2024 | **Analista de Suporte N2 · ERP fiscal** | Implantação de ERP, relatórios em SQL, obrigações fiscais (EFD ICMS/IPI, PIS/COFINS, SINTEGRA), MySQL/Firebird, mais de 6.000 atendimentos por ano |
-| 2010 – 2016 | **Analista de Sistemas · ERP** | Implantação de ERP, levantamento de requisitos e resolução de problemas em clientes |
-
 ---
 
 ## 🛠️ Projetos em destaque
